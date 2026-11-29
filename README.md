@@ -516,6 +516,15 @@ Lockabulary teaches European Portuguese, Spanish (Spain) and French vocabulary b
 - Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) for FSRS-6 scheduling with the default weights and 90% desired retention, at day granularity (short-term steps off).
 - All topics are free to study. With a subscription, you can create your own topics, decks and cards in an editor or through an MCP server for Claude Code and Cursor.
 
+#### [Mipha](https://mipha.ai/)
+
+  Mipha is a web app for learning English from real YouTube videos, with human-reviewed subtitles, a translation and explanations in the learner's native language (12 languages). Words saved while watching come back later as practice in their original sentences, and saved explanations as short quizzes.
+
+- Uses [go-fsrs](https://github.com/open-spaced-repetition/go-fsrs) v4 with the default FSRS-6 parameters, 90% desired retention and short-term scheduling enabled.
+- Only the first attempt at each question is graded, mapped to Again or Good; later corrections do not change the schedule.
+- Word practice puts saved words back into their original subtitle sentences (fill-in-the-blank and word-form questions); explanation practice uses multiple-choice, fill-in-the-blank and listening questions.
+- Watching, subtitles, translations and word lookups are free. FSRS-scheduled practice is part of the paid Pro plan.
+
 #### [Misu](https://misu.io/)
 
   Misu is a language learning flashcard app for iPhone and Android. It offers ready-made decks covering 1,500 common words in ten languages, and creates custom flashcards from typed words or scanned text, with meanings, example sentences, artwork and audio. Includes a visual flashcard editor and offline reviews.
