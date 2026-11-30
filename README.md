@@ -287,6 +287,15 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   Logseq uses [cljc-fsrs](https://github.com/open-spaced-repetition/cljc-fsrs) in its database version.
 
+#### [Mayinab](https://mayinab.com/)
+
+  Mayinab is an offline-first, chat-style study and note-taking app for Web (PWA), Android ([Google Play](https://play.google.com/store/apps/details?id=com.hamasaki.mayinab)), Windows ([Microsoft Store](https://apps.microsoft.com/detail/9p24b4wksr2z)), and Linux (AppImage), backed by local SQLite. Each subject works like a chat thread supporting Markdown, LaTeX, flashcards, cloze deletions, image occlusion, freehand drawing, a wiki-link knowledge graph, and optional BYOK or local Ollama AI. All offline features and FSRS-5 scheduling are free with no account required; optional Mayinab Cloud sync includes 250 MB free, with paid Basic (5 GB) and Pro (50 GB) storage plans.
+
+  - Uses its own pure-Dart implementation of FSRS-5 with the official 19 default parameters (`w0`–`w18`). No parameter optimizer runs in the app.
+  - Configurable desired retention from 70% to 97% (default 90%) and configurable maximum interval (up to 36,500 days).
+  - Four ratings (Again, Hard, Good, Easy); same-day reviews use FSRS-5 short-term stability (`w17`, `w18`), with no interval fuzz.
+  - Anki `.apkg` import (legacy and Anki 23.10+ Zstandard/Protobuf) optionally preserves scheduling state — importing native Anki FSRS stability and difficulty directly when present, or inferring FSRS-5 parameters from SM-2 intervals and ease factor while keeping due dates intact, along with media and cloze deletions.
+
 #### [Mena](https://apps.apple.com/app/id6801832470?pt=127899846&ct=awesomefsrs_mena)
 
   Mena is a visual note-taking app for iPhone, iPad and Mac. Notes, mind maps, PDFs, images and audio sit on an infinite canvas, and any board can become a flashcard deck. Cards can be drafted from notes on the device. Boards sync through the user's own iCloud, with no account. Free to download, with an optional Pro upgrade (monthly, yearly or lifetime).
