@@ -220,6 +220,12 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   Rember uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs).
 
+#### [Retenia](https://phoenixflow.co.uk/retinia)
+
+  Retenia is a free, offline, ad-supported flashcard and learning app for Android that requires no account. It ships with 70+ curated learning paths (765+ articles, ~716k words) across general knowledge, exam prep, languages and programming, and all reviews run on-device. Anki `.apkg` decks can be imported and exported.
+
+  Retenia uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 5.4.1 (FSRS-6) with the default ML-optimized parameters and four ratings: Again, Hard, Good and Easy. An on-device optimizer fits the 21 weights to your own review history once you have about 20 spaced reviews, and accepts the result only if it beats the defaults; no review data leaves the device.
+
 #### [Revu](https://revu.cards/)
 
   Revu is a local-first spaced repetition app for macOS built with SwiftUI. It features a Notion-inspired interface, Anki import (.apkg/.colpkg), study guides, exams, and workload forecasting.
