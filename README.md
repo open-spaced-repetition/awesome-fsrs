@@ -226,6 +226,12 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   Revu uses [swift-fsrs](https://github.com/open-spaced-repetition/swift-fsrs).
 
+#### [RivetCards](https://rivetcards.com/)
+
+  RivetCards is a flashcard app for iPhone and iPad. It imports Anki .apkg decks, lets you draw rectangular image-occlusion masks with Apple Pencil, and keeps cards on the device with no account. Free for 100 cards you create; Pro is a one-time purchase.
+
+  RivetCards uses a Swift port of [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 6.0.0 (FSRS-6) with 90% desired retention.
+
 #### [spacedrep](https://github.com/wpwilson10/spacedrep)
 
   A CLI and MCP server for spaced repetition with .apkg import/export. Designed for scripting and AI agent workflows, no GUI required. Available on [PyPI](https://pypi.org/project/spacedrep/).
