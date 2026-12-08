@@ -375,6 +375,14 @@ Open source, open data, local first.
 
 Native incremental reading with integrated FSRS scheduling, powered by [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs).
 
+#### [Subraya](https://github.com/Dio77799/subraya)
+
+  Subraya brings back a few of your book highlights every day. It imports Kindle's `My Clippings.txt`, the KOReader JSON export, Markdown and CSV, and runs offline on Android, Windows and Linux with no account. Free and open source (AGPL 3.0).
+
+  - FSRS-6 via [dart-fsrs](https://github.com/open-spaced-repetition/dart-fsrs) 2.0.1 with the 21 default parameters, 90% desired retention and fuzz on. No optimizer runs yet.
+  - No learning or relearning steps, so every answer schedules whole days. A highlight has no right answer, so the buttons are Again (Again), Keep (Good) and Less often (Easy); Discard takes it out of review.
+  - A daily session of 5 to 15 highlights, due ones first, with at most 3 from one book when there are enough books.
+
 ### Specialized Flashcard
 
 #### [AI Japanese Tutor](https://www.aijapanesetutor.org)
