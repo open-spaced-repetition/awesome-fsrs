@@ -287,6 +287,15 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   Logseq uses [cljc-fsrs](https://github.com/open-spaced-repetition/cljc-fsrs) in its database version.
 
+#### [MaskStudy](https://maskstudy.app/en/)
+
+  MaskStudy is a native study app for iPad and iPhone that schedules the PDFs you already have instead of separate cards. You draw masks over the words, formulas or diagrams you want to memorize on a textbook, a handout or your own notebook page, tap a mask to check the answer, and each mask becomes its own FSRS item. Masks are tinted green, yellow or red by their current retrievability, so opening a page shows what is fading. Pages can also be printed with the masked parts as blanks. Syncs through iCloud with no account. Free on the [App Store](https://apps.apple.com/app/id6784281678) to edit and study up to four books; a subscription or one-time purchase removes the limit.
+
+  - Uses its own Swift implementation of FSRS-5 with the 19 default parameters.
+  - Three ratings (×, △, ○) map to Again, Hard and Good. New and lapsed masks go through short learning steps before FSRS takes over.
+  - An on-device optimizer fits the parameters to your own review history, shows whether the fitted parameters predict your answers better, and lets you apply them or go back to the defaults.
+  - Desired retention defaults to 90%.
+
 #### [Mayinab](https://mayinab.com/)
 
   Mayinab is an offline-first, chat-style study and note-taking app for Web (PWA), Android ([Google Play](https://play.google.com/store/apps/details?id=com.hamasaki.mayinab)), Windows ([Microsoft Store](https://apps.microsoft.com/detail/9p24b4wksr2z)), and Linux (AppImage), backed by local SQLite. Each subject works like a chat thread supporting Markdown, LaTeX, flashcards, cloze deletions, image occlusion, freehand drawing, a wiki-link knowledge graph, and optional BYOK or local Ollama AI. All offline features and FSRS-5 scheduling are free with no account required; optional Mayinab Cloud sync includes 250 MB free, with paid Basic (5 GB) and Pro (50 GB) storage plans.
