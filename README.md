@@ -117,6 +117,16 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
   - Files of any type; images, PDF, audio and video open in the browser.
 - Flashcards need the Pro plan ($12/month). But there's a generous 30-day trial with no credit card required. Bookmarks are free up to 10,000.
 
+#### [Etch](https://etch.barteknowak.com/)
+
+Etch is a spaced-repetition flashcard app for Android whose cards come to you: when a card is due, it pops up over whatever you're doing as you unlock your phone, on a timer, or when you open an app you chose. It also has ordinary study sessions, cloze and image-occlusion cards, and ready-made decks, including language courses with audio. No account; the collection stays on the phone. Free, with a one-time Pro purchase. Closed source. On [Google Play](https://play.google.com/store/apps/details?id=com.barteknowak.etch).
+
+- FSRS-6 ported to Kotlin from fsrs-rs, with the 21 default parameters of fsrs-rs 6.6.2; desired retention is a setting. No per-user optimizer.
+- Two grades, Again and Good (shown as "Not quite" and "Got it"). Intervals are whole days, with py-fsrs's fuzz range, seeded per answer.
+- A reversible card keeps a separate schedule for each direction.
+- Imports Anki `.apkg` and `.colpkg` with each card's FSRS memory state and due date; a card without one gets a stability estimated from its interval and a difficulty from its ease.
+- Pro can give each group of cloze blanks or occlusion masks its own schedule.
+
 #### [Etude](https://zibhelina.github.io/etude/)
 
   Etude is a free, open-source (MIT), self-hosted flashcard app where every card type is a small program. A card can generate fresh numbers to compute on every review, ask you to find the checkmate on a real board, play a chord on a piano, drag events onto a timeline, or draw a diagram; open answers can be graded by AI (your own API key, a local endpoint, or Sign in with ChatGPT), or not at all. It runs in the browser on desktop and phones (with a one-click Mac app), stores everything in a local SQLite database, and every action is also a CLI command with JSON output, so an AI agent can build and manage your decks. Source on [GitHub](https://github.com/Zibhelina/etude).
