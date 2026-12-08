@@ -651,6 +651,15 @@ Available on [App Store](https://apps.apple.com/app/id6789021306).
 
 Available on [App Store](https://apps.apple.com/app/id6789744088).
 
+#### [VocLock](https://littlelockstudio.app/)
+
+VocLock asks you one word from the language you are learning each time you unlock your Android phone (at most once every ten minutes), with a full learning app around it. Ready-made courses of about 2,000 to 2,800 frequent words with example sentences: French, Spanish, Italian, Portuguese, Turkish, Russian, Japanese, Korean and Chinese for English and German speakers, plus English and German.
+
+- Native Kotlin Multiplatform implementation of FSRS-4.5 with default parameters and 90% desired retention; intervals are capped at 365 days.
+- The grade comes from the answer itself (again or good); learners can also mark a word easy or hard. Only the first answer on a due day counts, since the lock screen may ask the same word several times a day.
+- New words take one short step (next day) before the model takes over.
+- Free with ads; optional Pro subscription. Available on [Google Play](https://play.google.com/store/apps/details?id=com.voclock&referrer=awesome-fsrs); an iPhone version is in development.
+
 #### [Word2Sentence](https://github.com/ArabidopsisDev/Word2Sentence)
 
 Word2Sentence is a local-first Windows desktop app for learning vocabulary through sentence production. AI generates multilingual writing scenarios, provides inline feedback and post-answer usage cards, and automatically evaluates target-word recall without self-rating buttons.
