@@ -431,6 +431,10 @@ Calculus Daily is a free, open-source (MIT), offline practice app for derivative
 
   Chessbook overhauled its spaced repetition system [using FSRS-4.5](https://x.com/chessbookcom/status/1805137108991946775).
 
+#### [Dasi](https://studiojin.dev/dasi/)
+
+English vocabulary app for TOEIC, TOEFL and GRE with FSRS scheduling, ready-made exam packs and meanings in Korean, Japanese, Traditional Chinese and Spanish (iOS/Android).
+
 #### [flangu](https://flangu.app/?utm_source=awesome-fsrs&utm_medium=listing)
 
   flangu is a flashcard app for language learners on iPhone and Android. You translate a word or phrase once, in any pair of 31 languages, and flangu builds the card: pronunciation, meanings and example sentences. Unlimited cards, translations and reviews are free with no ads; an optional Pro subscription adds images, a Personal Tutor, statistics and FSRS optimisation.
