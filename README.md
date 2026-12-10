@@ -337,6 +337,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
   - Includes experimental FSRS-6 scheduling powered by a Python helper.
   - Provides guides, migration tools, and mailing lists to support long-term study workflows.
 
+#### [Postgrad Study Engine](https://github.com/wysking/postgrad-study-engine)
+
+  A local-first, Git-backed long-term learner memory and study engine designed for exam prep (built for China's postgraduate entrance exam / Kaoyan, usable for any structured curriculum) and AI tutor workflows (ChatGPT, Claude, Gemini). Stores append-only JSONL learning records, runs error-cause diagnosis and prerequisite-aware daily scheduling, and optionally bridges Google Drive/Gmail (Apps Script) and read-only AnkiWeb vocabulary telemetry. Free and open source (MIT for code, CC BY 4.0 for docs/schemas).
+
+  - Optional FSRS-6 adapter via pinned [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs) 6.3.2 (`scripts/fsrs_adapter.py`) alongside the zero-dependency half-life baseline, with `enable_fuzzing=False`.
+  - Requires explicit observed `1..4` ratings linked to atomic unassisted recall events (binary correctness is never silently mapped to Good/Easy) and complete intervening exposure history on every rated unit; computes inter-day retrievability and Brier score.
+  - Supports optional `fsrs[optimizer]==6.3.2` parameter fitting (`optimize=True`), explicitly labeled `in_sample_not_validation`, and keeps adapter outputs isolated from silently overwriting the cross-subject prerequisite scheduler.
+
 #### [RemNote](https://www.remnote.com/)
 
   Multiplatform note-taking application with a simple and streamlined process of creating flashcards. Has an active community with student-made materials for exam preparation. Available for offline and online usage.
