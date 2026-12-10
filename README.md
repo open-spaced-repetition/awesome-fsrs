@@ -381,6 +381,12 @@ Open source, open data, local first.
 
 Native incremental reading with integrated FSRS scheduling, powered by [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs).
 
+#### [Kejue Study Toolbox](https://kejueai.cn)
+
+[Kejue Study Toolbox](https://kejueai.cn) ([GitHub](https://github.com/SuperDaniel-cn/study-toolkit)) is a local-first AI PDF reader, academic reflow engine, and spaced repetition workspace for desktop (Windows 64-bit, Apple Silicon macOS) and self-hosted Linux Docker/NAS deployments, with mobile browser access via end-to-end encrypted (E2EE) QR pairing. It parses multi-column academic PDFs and complex LaTeX formulas into responsive single-column or synchronized bilingual views, offers inline AI Q&A with clickable line-level source citations, and generates source-linked active recall quizzes and daily study digests. Reading, local PDF reflow, BYO-API/local LLM Q&A, and FSRS flashcard review work 100% offline and are free on desktop and mobile; optional paid cloud services cover GPU-accelerated cloud PDF reflow (pay-per-book) and an encrypted remote reading relay (starting at ¥49/month). Currently features a Chinese UI with full support for English academic literature.
+
+Uses FSRS-6 via the official Rust [`fsrs`](https://crates.io/crates/fsrs) crate (`fsrs-rs` 6.6.2) with the 21 default parameters (`FSRS::default()`, no per-user optimizer). The review log is the source of truth and intervals are replayed from it rather than stored on the card. Desired retention defaults to 90% and is configurable per library (70%–99%) in Review settings. Features four ratings (Again, Hard, Good, Easy), no interval fuzzing, and whole-day scheduling (minimum 1 day, no Anki-style same-day learning steps; same-day repeat ratings are logged with `delta_t = 0`). Every review card links directly back to its exact page and highlight in the source PDF.
+
 #### [Subraya](https://github.com/Dio77799/subraya)
 
   Subraya brings back a few of your book highlights every day. It imports Kindle's `My Clippings.txt`, the KOReader JSON export, Markdown and CSV, and runs offline on Android, Windows and Linux with no account. Free and open source (AGPL 3.0).
