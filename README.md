@@ -500,6 +500,13 @@ Japanese Learning is a web course for German speakers preparing for JLPT N5: les
 
   Supports English, Japanese, French, Korean, Italian, Spanish, and Chinese. All photos are stored locally on device for privacy. Available on iOS, Android, and APK.
 
+#### [Kaisho](https://kaisho.gruber.software)
+
+Japanese kanji handwriting trainer for iPhone, iPad and Android. You write each kanji by hand and every stroke is graded as you draw it, stroke order included. Covers all 2,136 jōyō kanji plus more than 4,000 others, and can import kanji passed on WaniKani. Free for 80 kanji; Premium (monthly or yearly subscription) removes the limit and adds sync and a schedule fitted to your own reviews.
+
+- Uses [fsrs-rs](https://github.com/open-spaced-repetition/fsrs-rs) to schedule reviews with FSRS-7.
+- For Premium users, the server fits FSRS parameters to their own reviews once there are enough. Everyone else gets the default parameters.
+
 #### [LangOrbit](https://langorbit.com)
 
 LangOrbit is a web app for learning English or Spanish by reading real books: a translation beside the text, a tap on any word saves it, and the words you save come back in a short daily lesson.
