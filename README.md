@@ -214,6 +214,13 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - See [pricing](https://www.readfrog.app/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-fsrs&utm_content=en) and the public [roadmap](https://feedback.readfrog.app/roadmap?utm_source=github&utm_medium=readme&utm_campaign=awesome-fsrs&utm_content=en).
 - The [GPLv3-licensed browser extension](https://github.com/mengxi-ream/read-frog) is available for Chrome, Edge, and Firefox.
 
+#### [Recall](https://recall.cards/)
+
+  Recall is a powerful flashcard app for the web. It imports Anki decks, generates cards with AI, and comes with a free library of community-made decks. Decks can also be built and edited from Claude and other AI assistants through its MCP server. 
+
+- Recall uses its own TypeScript implementation of FSRS-4.5.
+- Default target retention is set to 90%.
+
 #### [Rember](https://www.rember.com/)
 
   A simple yet powerful spaced repetition system designed to help you remember more. It uses AI to automatically generate cards and FSRS-5 to schedule your reviews.
