@@ -88,6 +88,13 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 - Intervals of three days or more get Anki-style fuzz. Same-day reviews use FSRS-6 short-term scheduling.
 - Anki imports render note templates, including cloze deletions, and bring over images and tags. Review history, scheduling state and audio aren't imported, so FSRS starts from your first review in Cognito.
 
+#### [DecksMD](https://decksmd.app/)
+
+  DecksMD turns markdown notes into flashcards: headings, tables and `==highlights==` in a folder of `.md` files become cards, with no separate deck to build. It is an app for iPhone and iPad (one-time purchase) and Android (free), and an Obsidian plugin (free, open source). It imports Anki `.apkg` decks with media and review history. An optional subscription adds AI card generation; your own API key works too.
+
+- FSRS-6 is the scheduler, in its own TypeScript implementation ([decks-core](https://github.com/dscherdi/decks-core), AGPL-3.0).
+- The Obsidian plugin trains the FSRS-6 parameters on your own review history, on the device.
+
 #### [Deckumi](https://deckumi.app/fsrs-flashcards)
 
   Deckumi is a web flashcard app that uses AI to create editable question-and-answer and cloze cards from PDFs and text notes, which you can check against their source before studying. The interface is available in 14 languages. Fixed examples are free to explore; AI generation uses credits from paid monthly memberships.
@@ -314,6 +321,8 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
   A personal notes, journaling, knowledge base, and project management application that allows the user to easily visualize relationships between information in graph form. Connect your notes via hyperlinks and install many community plugins made for Obsidian.
 
   - [obsidian-spaced-repetition-recall](https://github.com/open-spaced-repetition/obsidian-spaced-repetition-recall) is a modified version of obsidian-spaced-repetition and merging recall plugin to use seperate json data file. It uses FSRS-6.
+
+  - [Decks](https://github.com/dscherdi/decks) turns the notes you already write into flashcards from headings, tables and highlights, with no card syntax. It uses FSRS-6 and can train the parameters on your review history on the device.
 
   - [HiNote](https://github.com/CatMuse/HiNote) is a powerful Obsidian extension that helps you add comments to highlighted notes, use AI for thinking, and FSRS-6 for memory.
 
