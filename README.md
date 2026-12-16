@@ -53,6 +53,10 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 
 ### General Flashcard
 
+#### [AceCards](https://acecards.app/)
+
+  AceCards is a native flashcard app for iPhone, iPad, Mac, and Apple Watch on the [App Store](https://apps.apple.com/app/apple-store/id6819366772?pt=128636440&ct=awesome_fsrs&mt=8). Built around FSRS 4.5 with offline storage and private iCloud sync (no account required), it imports standard Anki `.apkg` decks and Quizlet lists, includes native Image Occlusion and an on-device Photo OCR textbook scanner, and ships with a 365-day review heatmap. Core flashcards, `.apkg` import, and FSRS 4.5 reviews are free; optional PRO adds unlimited OCR, iCloud sync, and advanced stats.
+
 #### [Anki](https://apps.ankiweb.net/)
 
   Free and open source, content-agnostic flashcard application for Windows, Mac, Linux, iPhone, and Android. Supports text, images, audio, videos, and scientific markup (via LaTex). Offers free synchronization service using AnkiWeb, with community-shared add-ons and decks.
