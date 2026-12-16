@@ -497,6 +497,15 @@ English vocabulary app for TOEIC, TOEFL and GRE with FSRS scheduling, ready-made
 
 Available on the [App Store](https://apps.apple.com/app/id6804247495?pt=129244073&ct=awesome-fsrs&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=app.flangu&referrer=utm_source%3Dawesome-fsrs).
 
+#### [Fluent Lens](https://getfluentlens.com/?ref=fsrs)
+
+A live English speaking coach for the phone browser and Even Realities G2 glasses. It listens while you talk, suggests a more natural way to say a sentence, and turns each of your own spoken mistakes into a flashcard.
+
+- FSRS via [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 5.x, default parameters, desired retention 0.9, fuzz on, day-scale only (no learning steps).
+- Making the same mistake again in conversation makes its card due at once and counts the repeat.
+- Exports to Anki as CSV.
+- Paid, closed source. 60 minutes free, no account.
+
 #### [Fluentish](https://fluentish.co/)
 
 Fluentish is a language-learning app for iPhone, iPad and Android, built to replace doomscrolling: an endless, adaptive feed of short exercises instead of lessons to finish. It has seven learning pairs: English to Spanish, Italian, French, German or Modern Standard Arabic, and Spanish or French to English.
