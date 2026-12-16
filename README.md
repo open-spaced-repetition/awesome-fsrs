@@ -266,6 +266,12 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   spacedrep uses [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs).
 
+#### [studycards.io](https://studycards.io/)
+
+  studycards.io is a flashcard app for the web. It writes cards from notes, PDFs and slides with built-in AI or with your own ChatGPT, Claude or Gemini, imports and exports Anki .apkg decks, and has a hosted MCP server so AI assistants can build decks.
+
+- studycards.io uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs).
+
 #### [StudyDaily](https://www.studydaily.app/en)
 
   StudyDaily is a flashcard app for iPhone, iPad, Mac, Android, Windows and the web, built around FSRS-6. It imports Anki `.apkg` and `.colpkg` files with scheduling state, FSRS memory (stability and difficulty), deck presets, review history and media, so imported cards keep their due dates instead of resetting to new, and exports back to `.apkg`, `.colpkg` or CSV. A [published round-trip test](https://www.studydaily.app/en/guides/anki-to-studydaily-migration-test) moves a deck built with Anki 26.9.3 into StudyDaily and back, and compares every card and review log entry. Study, import and export work offline without an account; optional Premium adds sync between devices.
