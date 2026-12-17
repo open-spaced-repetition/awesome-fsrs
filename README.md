@@ -690,6 +690,10 @@ Available on the [web](https://polidict.com), [App Store](https://apps.apple.com
 
 Available on [App Store](https://apps.apple.com/app/id6749474456) and [Google Play](https://play.google.com/store/apps/details?id=fun.codechat.poker.repoker).
 
+#### [Recabulary](https://www.recabulary.com)
+
+Recabulary is a vocabulary flashcard app (iOS, Android, web) with ready-made decks and native-speaker audio. New accounts start on FSRS-7, but users can switch (back) to FSRS-6 any time.
+
 #### [Rhythm Word](https://rhythmword.com)
 
   Rhythm Word is an iOS vocabulary learning app that helps users build and retain English vocabulary through AI-generated context sentences and spaced repetition.
