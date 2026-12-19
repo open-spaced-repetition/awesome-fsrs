@@ -113,6 +113,13 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 
   Discito uses its own Swift FSRS-6 port (validated for parity against [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs)), with the parameter optimizer bridging [fsrs-rs](https://github.com/open-spaced-repetition/fsrs-rs) via swift-bridge FFI.
 
+#### [downpat](https://getdownpat.app/en)
+
+  downpat is a free web flashcard app with a catalog of ready-made topics on English vocabulary and grammar, history and general knowledge. Your own cards take formatted text, pictures, audio, video, cloze gaps and diagrams drawn on your own pictures. It imports Anki `.apkg` decks with their media and cloze gaps and exports cards back to an Anki deck.
+
+- SM-2 is the default scheduler. FSRS-6 can be switched on in the profile or for a single topic, with an adjustable desired retention.
+- FSRS-6 is implemented in PHP after [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs), with the default parameters and day intervals.
+
 #### [Dushed](https://dushed.com/)
 
   Dushed is a web app that keeps your flashcards, notes, bookmarks, web feeds, Kindle highlights and files in one private library. A flashcard can refer to the note, web page, file or PDF page that it came from, and these references show during a review. Full-text search covers the whole library, including the text inside PDF files. A [demo](https://demo.dushed.com) is available without an account.
