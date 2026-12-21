@@ -713,6 +713,10 @@ Available on [App Store](https://apps.apple.com/app/id6749474456) and [Google Pl
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+
+#### [VektaDeck](https://vektadeck.com/)
+VektaDeck is a free browser-based active recall tool for architecture diagrams (AWS VPC, Kubernetes, TCP/TLS 1.3) and STEM/medical image occlusion with Anki `.apkg` import.
+- Uses local-first FSRS-6 scheduling in the browser with Anki `.apkg` deck import and interactive SVG diagram fill-in-the-blank review.
 #### [Verbamor](https://verbamor.com)
 
   Verbamor is an iOS app for people who take language lessons or have real conversations in a new language. It records the lesson, transcribes it, and turns the words and phrases you met into flashcards, each with a picture, an example sentence and audio. It covers Spanish, French, Italian, Portuguese and Russian.
