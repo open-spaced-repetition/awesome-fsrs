@@ -92,6 +92,16 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 - Intervals of three days or more get Anki-style fuzz. Same-day reviews use FSRS-6 short-term scheduling.
 - Anki imports render note templates, including cloze deletions, and bring over images and tags. Review history, scheduling state and audio aren't imported, so FSRS starts from your first review in Cognito.
 
+#### [Deckmere](https://deckmere.com/)
+
+  Deckmere is a native flashcard app for iPhone, iPad and Android, on the [App Store](https://apps.apple.com/app/apple-store/id6801221665?pt=129052259&ct=awesome-fsrs&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=nl.oomny.cardpile). It imports Anki `.apkg` and `.colpkg` packages with images, audio, cloze cards, tags and subdecks, and exports back to Anki or CSV. Studying, import, export and backup are free with no card limit and no account. A one-time purchase adds the tools to make cards with images, audio, cloze and image occlusion, or from PDFs and photos. Closed source.
+
+- FSRS-6 through [swift-fsrs](https://github.com/open-spaced-repetition/swift-fsrs) on iPhone and iPad, and a Kotlin port of the same commit on Android that is tested against values measured from the Swift library.
+- From 1,000 reviews on, the app can fit the parameters to your own history on the device, with a port of the [fsrs-rs](https://github.com/open-spaced-repetition/fsrs-rs) optimizer. Every fifth card is held out, and the fitted parameters are only used if they predict those reviews at least as well as the defaults.
+- Desired retention is set per deck from 70% to 97%; the default is 90%. Four ratings, each with its next interval shown before you tap. Fuzz is on.
+- If you keep your Anki progress on import, cards keep their FSRS memory state. A card without one gets its complete review log replayed. A card with an incomplete log starts fresh and is listed in the import report.
+- A separate self-check asks how sure you are before it shows the answer. It leaves the FSRS schedule alone.
+
 #### [DecksMD](https://decksmd.app/)
 
   DecksMD turns markdown notes into flashcards: headings, tables and `==highlights==` in a folder of `.md` files become cards, with no separate deck to build. It is an app for iPhone and iPad (one-time purchase) and Android (free), and an Obsidian plugin (free, open source). It imports Anki `.apkg` decks with media and review history. An optional subscription adds AI card generation; your own API key works too.
