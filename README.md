@@ -524,6 +524,12 @@ Available on [App Store](https://apps.apple.com/app/apple-store/id6795129722?pt=
 - No rating buttons in multiple-choice mode: a wrong answer is `Again`, a correct one is `Easy`, `Good` or `Hard` by answer time (4 s and 10 s by default, longer for scenario decks). In recall mode the options are hidden and the learner grades themselves: "I knew it" is `Good`, "I didn't know" is `Again`.
 - [How Gnoseed schedules with FSRS](https://gnoseed.com/algorithms/fsrs), with an interval calculator.
 
+#### [Holdword](https://getholdword.com)
+
+  Holdword is a Bible memory app for iPhone, iPad and Android. You type the first letter of each word of a verse while more words disappear each round, and then FSRS decides which verses are due each day. It works offline with no account. Free for up to 15 verses, then one payment with no subscription. Available on the [App Store](https://apps.apple.com/app/id6849422510) and [Google Play](https://play.google.com/store/apps/details?id=com.holdword.app).
+
+- Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) on the device.
+
 #### [HSRS](https://github.com/satchelspencer/hsrs) 
 
 Intended for language learning, HSRS continuously refreshes card content using a system of parameterized grammar cards. Individual reviews of a card reschedule all sub-cards in the parameter tree using bayesian statistics to estimate the contributions of each. Changes to stability from FSRS are interpolated in retrievability-space according to their probability. 
