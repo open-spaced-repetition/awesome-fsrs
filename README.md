@@ -576,6 +576,12 @@ LangOrbit is a web app for learning English or Spanish by reading real books: a 
 - Own C# implementation of FSRS-6 (21 weights, learnable decay), checked against the py-fsrs 6.3.1 reference vectors with its default parameters; desired retention 0.9. Closed source.
 - Words and phrases saved from reading are scheduled by FSRS. Review history is logged for a future per-user optimizer; there is none yet.
 
+#### [Learn the Dao](https://learnthedao.com)
+
+A free website for learning the Tao Te Ching by heart, one short phrase at a time, in James Legge's 1891 translation and others. You say or type a phrase from memory; a typed phrase is compared with the text word by word. No account is needed to start.
+
+- Uses ts-fsrs to schedule each phrase, with 90% desired retention by default. There are no same-day steps, so the shortest gap is one day.
+
 #### [LeetFlash](https://leetflash.com/)
 
   LeetFlash is a flashcard review app for review LeetCode algorithm questions. It leverages TS-FSRS for scheduling flashcards.
