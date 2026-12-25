@@ -260,6 +260,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   RivetCards uses a Swift port of [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 6.0.0 (FSRS-6) with 90% desired retention.
 
+#### [Sona Flashcards](https://sona.study/)
+
+  Sona is a flashcard app for the web, iPhone ([App Store](https://apps.apple.com/us/app/sona-flashcards/id6811309357)) and Android ([Google Play](https://play.google.com/store/apps/details?id=study.sona.app)), with one account across all three. It imports Anki `.apkg` decks with images and audio, has eight quiz modes that never change the review schedule, and works offline for downloaded decks. Closed source. FSRS review, quizzes, offline access and sync are free, with up to 10 decks of 50 cards; an optional Pro subscription raises the limits and adds AI card generation and an MCP server for connecting Claude or ChatGPT.
+
+- Uses its own Ruby implementation of FSRS-6 with the 21 default parameters and 90% desired retention. No optimizer runs, so the weights aren't fitted to your review history.
+- Four ratings: Again, Hard, Good and Easy. Same-day reviews use FSRS-6 short-term scheduling, and no interval fuzz is applied.
+- Anki imports don't include review history or scheduling state, so FSRS starts from your first review in Sona.
+
 #### [spacedrep](https://github.com/wpwilson10/spacedrep)
 
   A CLI and MCP server for spaced repetition with .apkg import/export. Designed for scripting and AI agent workflows, no GUI required. Available on [PyPI](https://pypi.org/project/spacedrep/).
