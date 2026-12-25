@@ -290,6 +290,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - An optimizer, run from the app, fits the parameters to your own review log (at least 100 day-level reviews). It uses ts-fsrs's own forward model, pulls the fit toward the defaults, and keeps it only when it beats the defaults on the last 20% of reviews by date.
 - Anki imports bring their review history, so the fit can use reviews done in Anki.
 
+#### [Wenguka (温故卡)](https://decks.stringzhao.life/)
+
+  Wenguka is a free, ad-free, local-first flashcard app for iOS ([App Store](https://apps.apple.com/cn/app/id6825391869)), HarmonyOS ([AppGallery](https://appgallery.huawei.com/app/detail?id=com.stringzhao.flashcards)), and WeChat Mini Program (`温故卡`). No account is required: cards live in a local SQLite database with automatic local backup, and standard Anki `.apkg` / `.colpkg` decks can be imported (with images, audio, cloze deletions, and subdeck hierarchy) and exported back to `.apkg`. It also ships with 200 curated free decks (languages, exams, and general knowledge) with interactive web previews.
+
+- Uses its own zero-dependency TypeScript implementation of FSRS-6 with the 21 default parameters, validated against [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) v5.4.2 within `1e-9` tolerance.
+- Desired retention is fixed at 90% with day-granularity intervals; no per-user parameter optimizer or interval fuzz yet.
+- Supports both 4-rating (Again, Hard, Good, Easy) and 2-rating review modes; existing review histories are migrated into FSRS memory states via history replay.
+
 ### Note-taking
 
 #### [Conspecto](https://conspecto.org/)
