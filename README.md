@@ -713,6 +713,15 @@ Available on [App Store](https://apps.apple.com/app/id6749474456) and [Google Pl
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+#### [The Sentence Mage](https://chocobooyy.itch.io/sentence-mage)
+
+  The Sentence Mage is a pixel art puzzle game that teaches Japanese sentences. You put word stones in a row, and the world does exactly what your sentence says. It starts from zero, with a few kana, and builds up to short sentences. Free, in the browser and for Windows, macOS, Linux and Android.
+
+- Uses its own GDScript implementation of FSRS-6 with the 21 default parameters, checked against a reference test from [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs). No optimizer runs in the game.
+- 90% desired retention, a 365-day maximum interval and no fuzz.
+- No rating buttons. Only the first sentence you try in a scene counts: solving it is `Good`, or `Hard` if you needed help, and a sentence that breaks gives `Again` to the known word where it broke.
+- Due words decide which review scenes come next.
+
 #### [Verbamor](https://verbamor.com)
 
   Verbamor is an iOS app for people who take language lessons or have real conversations in a new language. It records the lesson, transcribes it, and turns the words and phrases you met into flashcards, each with a picture, an example sentence and audio. It covers Spanish, French, Italian, Portuguese and Russian.
