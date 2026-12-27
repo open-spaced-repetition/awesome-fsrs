@@ -524,6 +524,13 @@ Available on [App Store](https://apps.apple.com/app/apple-store/id6795129722?pt=
 - No rating buttons in multiple-choice mode: a wrong answer is `Again`, a correct one is `Easy`, `Good` or `Hard` by answer time (4 s and 10 s by default, longer for scenario decks). In recall mode the options are hidden and the learner grades themselves: "I knew it" is `Good`, "I didn't know" is `Again`.
 - [How Gnoseed schedules with FSRS](https://gnoseed.com/algorithms/fsrs), with an interval calculator.
 
+#### [Hanstella: HSK Vocabulary](https://words.iluming.tech/)
+
+**Hanstella** is a free, no-signup Mandarin Chinese vocabulary atlas covering all 11,000 entries across the revised HSK 3.0 (Levels 1–9) syllabus, with 22,000 graded example sentences across 9 languages, 33,000 Mandarin audio clips, interactive stroke-order practice, and an offline HSK text level checker.
+
+- Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (`^5.4.2`) for multi-facet spaced repetition scheduling independently across Listening, Character Reading, Pinyin IME input, and Writing practice tracks.
+- Local-first storage on Web (PWA) and [iOS](https://apps.apple.com/app/id6841851488) with optional anonymous 8-character cross-device sync codes.
+
 #### [HSRS](https://github.com/satchelspencer/hsrs) 
 
 Intended for language learning, HSRS continuously refreshes card content using a system of parameterized grammar cards. Individual reviews of a card reschedule all sub-cards in the parameter tree using bayesian statistics to estimate the contributions of each. Changes to stability from FSRS are interpolated in retrievability-space according to their probability. 
