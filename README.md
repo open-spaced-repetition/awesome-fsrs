@@ -742,10 +742,21 @@ Available on [App Store](https://apps.apple.com/us/app/schwanki-scroll-anki-voca
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+#### [Unitorly](https://www.unitorly.com/en)
+
+A study planner for learning with AI apps. Claude or ChatGPT teaches through Unitorly's MCP connector; Unitorly keeps the learner's record per competency and schedules every review.
+
+- Scheduler: FSRS-5, for competencies and for flashcard decks
+- Plans towards exam dates: material for an upcoming exam is pulled forward and reviewed before the date
+- Closed source; public documentation: https://github.com/unitorly/unitorly-mcp
+- Pricing: CHF 4.90 / EUR 4.90 / USD 5.90 per month, first month free
+
 
 #### [VektaDeck](https://vektadeck.com/)
+
 VektaDeck is a free browser-based active recall tool for architecture diagrams (AWS VPC, Kubernetes, TCP/TLS 1.3) and STEM/medical image occlusion with Anki `.apkg` import.
 - Uses local-first FSRS-6 scheduling in the browser with Anki `.apkg` deck import and interactive SVG diagram fill-in-the-blank review.
+
 #### [Verbamor](https://verbamor.com)
 
   Verbamor is an iOS app for people who take language lessons or have real conversations in a new language. It records the lesson, transcribes it, and turns the words and phrases you met into flashcards, each with a picture, an example sentence and audio. It covers Spanish, French, Italian, Portuguese and Russian.
