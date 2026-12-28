@@ -92,6 +92,15 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 - Intervals of three days or more get Anki-style fuzz. Same-day reviews use FSRS-6 short-term scheduling.
 - Anki imports render note templates, including cloze deletions, and bring over images and tags. Review history, scheduling state and audio aren't imported, so FSRS starts from your first review in Cognito.
 
+#### [Cramdeck](https://cramdeck.fyi/)
+
+  Cramdeck is a free, open-source (MIT) web flashcard app for students, with flashcards, learn, match and practice tests. You can make a set without an account and it stays in your browser; signing up syncs it across devices. It imports pasted exports from Quizlet, Knowt and Anki, installs to the home screen and works offline. Source on [GitHub](https://github.com/dimpy-labs/cramdeck).
+
+- Uses its own small JavaScript implementation of FSRS-6, with default parameters and 90% desired retention. No optimizer runs, so the weights aren't fitted to your review history.
+- Four ratings (Again, Hard, Good and Easy) in review, with learning steps and no fuzz.
+- A set can have an exam date: no card is scheduled past it, and the last three days go to your weakest cards.
+- Pasted imports bring over card text only, so FSRS starts from your first review in Cramdeck.
+
 #### [DecksMD](https://decksmd.app/)
 
   DecksMD turns markdown notes into flashcards: headings, tables and `==highlights==` in a folder of `.md` files become cards, with no separate deck to build. It is an app for iPhone and iPad (one-time purchase) and Android (free), and an Obsidian plugin (free, open source). It imports Anki `.apkg` decks with media and review history. An optional subscription adds AI card generation; your own API key works too.
