@@ -185,6 +185,13 @@ Klappa is a free flashcard app for the web and macOS, built by a dental student 
 
 - Markji uses the MMX algorithm, a variant of FSRS developed by the same creator.
 
+#### [MedAnkiGen](https://medankigen.com/)
+
+> Turns lecture slides and notes into Anki cards and practice exam questions, for medical and healthcare students.
+
+- FSRS schedules review of the practice exam questions inside the web app; flashcards are exported as .apkg to study in Anki.
+- Uses its own TypeScript implementation of FSRS-5 based on [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs), with 90% desired retention and four ratings. No optimizer runs, so the weights aren't fitted to your review history.
+
 #### [Mochi Cards](https://mochi.cards/)
 
   **Mochi Cards** is a modern, Markdown-powered flashcard app available on Web, Desktop (Windows/macOS/Linux), and Mobile (iOS/Android).  
