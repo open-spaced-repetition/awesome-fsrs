@@ -825,6 +825,17 @@ VektaDeck is a free browser-based active recall tool for architecture diagrams (
 
 Available on [App Store](https://apps.apple.com/app/id6789744088).
 
+#### [Vocalibur](https://vocalibur.app/en/)
+
+Vocalibur is an iPhone app for learning English vocabulary, from the most common word to the rarest: 30,000 ready-made cards ranked by frequency, each word in a sentence, for speakers of French, German, Spanish and Italian.
+
+- Native Swift implementation of FSRS-6, tested against [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs); 90% desired retention.
+- Once a learner has enough reviews, the app fits FSRS-6 parameters to their own history on the device, and offers them when they predict better than the defaults.
+- A word missed during a session comes back after about a dozen other cards.
+- Free without an account or ads, optional Premium. iPhone, iOS 18 or later.
+
+Available on [App Store](https://apps.apple.com/app/id6811388702).
+
 #### [VocLock](https://littlelockstudio.app/)
 
 VocLock asks you one word from the language you are learning each time you unlock your Android phone (at most once every ten minutes), with a full learning app around it. Ready-made courses of about 2,000 to 2,800 frequent words with example sentences: French, Spanish, Italian, Portuguese, Turkish, Russian, Japanese, Korean and Chinese for English and German speakers, plus English and German.
