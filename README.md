@@ -587,6 +587,14 @@ Fluentish is a language-learning app for iPhone, iPad and Android, built to repl
 
 Available on [App Store](https://apps.apple.com/app/apple-store/id6795129722?pt=128972566&ct=awesome-fsrs&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=co.fluentish.app&referrer=utm_source%3Dawesome-fsrs%26utm_medium%3Dlisting).
 
+#### [Get Chunks](https://www.getchunks.app/)
+
+Get Chunks is a free iPhone app for learning whole phrases (lexical chunks) instead of single words, in English, German, Spanish and French. You type a phrase and it fills in the translation and example sentences, or you start from a ready-made deck. Reviews mix flashcards with quizzes, gap-fills and sentence translation. No ads. Closed source.
+
+- Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 6.0.0 with 90% desired retention; fuzz and short-term steps are off. No optimizer runs, so the weights aren't fitted to your review history.
+
+Available on the [App Store](https://apps.apple.com/app/id6784009636).
+
 #### [Gnoseed](https://gnoseed.com)
 
   Gnoseed is a web flashcard app (installable as a PWA) for engineers studying DevOps, AI&LLM, Cloud, Security and certification topics. It has more than 6,600+ ready-made multiple-choice cards in 70+ decks, plus open-answer interview decks. Free; it works offline and without an account, and an optional Google sign-in syncs progress across devices.
