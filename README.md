@@ -323,6 +323,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - An optimizer, run from the app, fits the parameters to your own review log (at least 100 day-level reviews). It uses ts-fsrs's own forward model, pulls the fit toward the defaults, and keeps it only when it beats the defaults on the last 20% of reviews by date.
 - Anki imports bring their review history, so the fit can use reviews done in Anki.
 
+#### [unwritten-textbook](https://github.com/shimo4228/unwritten-textbook)
+
+  unwritten-textbook is a free, open-source (MIT) study system for fields that have no textbook. It is a GitHub template repository made of Markdown rules and small Python tools, run by an AI coding agent that supports scheduled runs, such as Claude Code. Each night the agent reads sources and writes the next lesson with its questions. In the morning the learner answers one question at a time. The unit that gets scheduled is a concept, and a due concept comes back as a question in a different scene.
+
+- FSRS through [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs) 6.3.3 with the default parameters.
+- Desired retention is 90%. Learning and relearning steps are turned off and fuzzing is disabled, so the same record always gives the same due dates.
+- There is no stored card state. Every answer is appended to a per-concept event log (again, hard or good), and each night the due dates are recomputed by replaying the whole log.
+
 #### [Wenguka (温故卡)](https://decks.stringzhao.life/)
 
   Wenguka is a free, ad-free, local-first flashcard app for iOS ([App Store](https://apps.apple.com/cn/app/id6825391869)), HarmonyOS ([AppGallery](https://appgallery.huawei.com/app/detail?id=com.stringzhao.flashcards)), and WeChat Mini Program (`温故卡`). No account is required: cards live in a local SQLite database with automatic local backup, and standard Anki `.apkg` / `.colpkg` decks can be imported (with images, audio, cloze deletions, and subdeck hierarchy) and exported back to `.apkg`. It also ships with 200 curated free decks (languages, exams, and general knowledge) with interactive web previews.
