@@ -784,6 +784,15 @@ Available on [App Store](https://apps.apple.com/us/app/schwanki-scroll-anki-voca
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+#### [The Sentence Mage](https://chocobooyy.itch.io/sentence-mage)
+
+  The Sentence Mage is a pixel art puzzle game that teaches Japanese sentences. You put word stones in a row, and the world does exactly what your sentence says. It starts from zero, with a few kana, and builds up to short sentences. Free, in the browser and for Windows, macOS, Linux and Android.
+
+- Uses its own GDScript implementation of FSRS-6 with the 21 default parameters, checked against a reference test from [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs). No optimizer runs in the game.
+- 90% desired retention, a 365-day maximum interval and no fuzz.
+- No rating buttons. Only the first sentence you try in a scene counts: solving it is `Good`, or `Hard` if you needed help, and a sentence that breaks gives `Again` to the known word where it broke.
+- Due words decide which review scenes come next.
+
 #### [Unitorly](https://www.unitorly.com/en)
 
 A study planner for learning with AI apps. Claude or ChatGPT teaches through Unitorly's MCP connector; Unitorly keeps the learner's record per competency and schedules every review.
@@ -792,7 +801,6 @@ A study planner for learning with AI apps. Claude or ChatGPT teaches through Uni
 - Plans towards exam dates: material for an upcoming exam is pulled forward and reviewed before the date
 - Closed source; public documentation: https://github.com/unitorly/unitorly-mcp
 - Pricing: CHF 4.90 / EUR 4.90 / USD 5.90 per month, first month free
-
 
 #### [VektaDeck](https://vektadeck.com/)
 
