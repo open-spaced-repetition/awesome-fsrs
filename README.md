@@ -101,6 +101,16 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 - A set can have an exam date: no card is scheduled past it, and the last three days go to your weakest cards.
 - Pasted imports bring over card text only, so FSRS starts from your first review in Cramdeck.
 
+#### [Deckmere](https://deckmere.com/)
+
+  Deckmere is a native flashcard app for iPhone, iPad and Android, on the [App Store](https://apps.apple.com/app/apple-store/id6801221665?pt=129052259&ct=awesome-fsrs&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=nl.oomny.cardpile). It imports Anki `.apkg` and `.colpkg` packages with images, audio, cloze cards, tags and subdecks, and exports back to Anki or CSV. Studying, import, export and backup are free with no card limit and no account. A one-time purchase adds the tools to make cards with images, audio, cloze and image occlusion, or from PDFs and photos. Closed source.
+
+- FSRS-6 through [swift-fsrs](https://github.com/open-spaced-repetition/swift-fsrs) on iPhone and iPad, and a Kotlin port of the same commit on Android that is tested against values measured from the Swift library.
+- From 1,000 reviews on, the app can fit the parameters to your own history on the device, with a port of the [fsrs-rs](https://github.com/open-spaced-repetition/fsrs-rs) optimizer. Every fifth card is held out, and the fitted parameters are only used if they predict those reviews at least as well as the defaults.
+- Desired retention is set per deck from 70% to 97%; the default is 90%. Four ratings, each with its next interval shown before you tap. Fuzz is on.
+- If you keep your Anki progress on import, cards keep their FSRS memory state. A card without one gets its complete review log replayed. A card with an incomplete log starts fresh and is listed in the import report.
+- A separate self-check asks how sure you are before it shows the answer. It leaves the FSRS schedule alone.
+
 #### [DecksMD](https://decksmd.app/)
 
   DecksMD turns markdown notes into flashcards: headings, tables and `==highlights==` in a folder of `.md` files become cards, with no separate deck to build. It is an app for iPhone and iPad (one-time purchase) and Android (free), and an Obsidian plugin (free, open source). It imports Anki `.apkg` decks with media and review history. An optional subscription adds AI card generation; your own API key works too.
@@ -275,6 +285,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 
   RivetCards uses a Swift port of [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 6.0.0 (FSRS-6) with 90% desired retention.
 
+#### [Sona Flashcards](https://sona.study/)
+
+  Sona is a flashcard app for the web, iPhone ([App Store](https://apps.apple.com/us/app/sona-flashcards/id6811309357)) and Android ([Google Play](https://play.google.com/store/apps/details?id=study.sona.app)), with one account across all three. It imports Anki `.apkg` decks with images and audio, has eight quiz modes that never change the review schedule, and works offline for downloaded decks. Closed source. FSRS review, quizzes, offline access and sync are free, with up to 10 decks of 50 cards; an optional Pro subscription raises the limits and adds AI card generation and an MCP server for connecting Claude or ChatGPT.
+
+- Uses its own Ruby implementation of FSRS-6 with the 21 default parameters and 90% desired retention. No optimizer runs, so the weights aren't fitted to your review history.
+- Four ratings: Again, Hard, Good and Easy. Same-day reviews use FSRS-6 short-term scheduling, and no interval fuzz is applied.
+- Anki imports don't include review history or scheduling state, so FSRS starts from your first review in Sona.
+
 #### [spacedrep](https://github.com/wpwilson10/spacedrep)
 
   A CLI and MCP server for spaced repetition with .apkg import/export. Designed for scripting and AI agent workflows, no GUI required. Available on [PyPI](https://pypi.org/project/spacedrep/).
@@ -312,6 +330,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - FSRS through [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs) 6.3.3 with the default parameters.
 - Desired retention is 90%. Learning and relearning steps are turned off and fuzzing is disabled, so the same record always gives the same due dates.
 - There is no stored card state. Every answer is appended to a per-concept event log (again, hard or good), and each night the due dates are recomputed by replaying the whole log.
+
+#### [Wenguka (温故卡)](https://decks.stringzhao.life/)
+
+  Wenguka is a free, ad-free, local-first flashcard app for iOS ([App Store](https://apps.apple.com/cn/app/id6825391869)), HarmonyOS ([AppGallery](https://appgallery.huawei.com/app/detail?id=com.stringzhao.flashcards)), and WeChat Mini Program (`温故卡`). No account is required: cards live in a local SQLite database with automatic local backup, and standard Anki `.apkg` / `.colpkg` decks can be imported (with images, audio, cloze deletions, and subdeck hierarchy) and exported back to `.apkg`. It also ships with 200 curated free decks (languages, exams, and general knowledge) with interactive web previews.
+
+- Uses its own zero-dependency TypeScript implementation of FSRS-6 with the 21 default parameters, validated against [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) v5.4.2 within `1e-9` tolerance.
+- Desired retention is fixed at 90% with day-granularity intervals; no per-user parameter optimizer or interval fuzz yet.
+- Supports both 4-rating (Again, Hard, Good, Easy) and 2-rating review modes; existing review histories are migrated into FSRS memory states via history replay.
 
 ### Note-taking
 
@@ -457,6 +483,10 @@ Native incremental reading with integrated FSRS scheduling, powered by [ts-fsrs]
 
 Uses FSRS-6 via the official Rust [`fsrs`](https://crates.io/crates/fsrs) crate (`fsrs-rs` 6.6.2) with the 21 default parameters (`FSRS::default()`, no per-user optimizer). The review log is the source of truth and intervals are replayed from it rather than stored on the card. Desired retention defaults to 90% and is configurable per library (70%–99%) in Review settings. Features four ratings (Again, Hard, Good, Easy), no interval fuzzing, and whole-day scheduling (minimum 1 day, no Anki-style same-day learning steps; same-day repeat ratings are logged with `delta_t = 0`). Every review card links directly back to its exact page and highlight in the source PDF.
 
+#### [ModernBlog](https://github.com/XJTLUmedia/Modernblog)
+
+ModernBlog embeds short quizzes in articles and links each answer to its source paragraph. It uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) to schedule each question in the reader's browser, rating missed answers Again and correct answers Good. Readers can revisit the article to practice due questions.
+
 #### [Subraya](https://github.com/Dio77799/subraya)
 
   Subraya brings back a few of your book highlights every day. It imports Kindle's `My Clippings.txt`, the KOReader JSON export, Markdown and CSV, and runs offline on Android, Windows and Linux with no account. Free and open source (AGPL 3.0).
@@ -558,6 +588,19 @@ Available on [App Store](https://apps.apple.com/app/apple-store/id6795129722?pt=
 - No rating buttons in multiple-choice mode: a wrong answer is `Again`, a correct one is `Easy`, `Good` or `Hard` by answer time (4 s and 10 s by default, longer for scenario decks). In recall mode the options are hidden and the learner grades themselves: "I knew it" is `Good`, "I didn't know" is `Again`.
 - [How Gnoseed schedules with FSRS](https://gnoseed.com/algorithms/fsrs), with an interval calculator.
 
+#### [Hanstella: HSK Vocabulary](https://words.iluming.tech/)
+
+**Hanstella** is a free, no-signup Mandarin Chinese vocabulary atlas covering all 11,000 entries across the revised HSK 3.0 (Levels 1–9) syllabus, with 22,000 graded example sentences across 9 languages, 33,000 Mandarin audio clips, interactive stroke-order practice, and an offline HSK text level checker.
+
+- Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (`^5.4.2`) for multi-facet spaced repetition scheduling independently across Listening, Character Reading, Pinyin IME input, and Writing practice tracks.
+- Local-first storage on Web (PWA) and [iOS](https://apps.apple.com/app/id6841851488) with optional anonymous 8-character cross-device sync codes.
+
+#### [Holdword](https://getholdword.com)
+
+  Holdword is a Bible memory app for iPhone, iPad and Android. You type the first letter of each word of a verse while more words disappear each round, and then FSRS decides which verses are due each day. It works offline with no account. Free for up to 15 verses, then one payment with no subscription. Available on the [App Store](https://apps.apple.com/app/id6849422510) and [Google Play](https://play.google.com/store/apps/details?id=com.holdword.app).
+
+- Uses [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) on the device.
+
 #### [HSRS](https://github.com/satchelspencer/hsrs) 
 
 Intended for language learning, HSRS continuously refreshes card content using a system of parameterized grammar cards. Individual reviews of a card reschedule all sub-cards in the parameter tree using bayesian statistics to estimate the contributions of each. Changes to stability from FSRS are interpolated in retrievability-space according to their probability. 
@@ -609,6 +652,12 @@ LangOrbit is a web app for learning English or Spanish by reading real books: a 
 
 - Own C# implementation of FSRS-6 (21 weights, learnable decay), checked against the py-fsrs 6.3.1 reference vectors with its default parameters; desired retention 0.9. Closed source.
 - Words and phrases saved from reading are scheduled by FSRS. Review history is logged for a future per-user optimizer; there is none yet.
+
+#### [Learn the Dao](https://learnthedao.com)
+
+A free website for learning the Tao Te Ching by heart, one short phrase at a time, in James Legge's 1891 translation and others. You say or type a phrase from memory; a typed phrase is compared with the text word by word. No account is needed to start.
+
+- Uses ts-fsrs to schedule each phrase, with 90% desired retention by default. There are no same-day steps, so the shortest gap is one day.
 
 #### [LeetFlash](https://leetflash.com/)
 
@@ -750,6 +799,15 @@ Available on [App Store](https://apps.apple.com/us/app/schwanki-scroll-anki-voca
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+#### [The Sentence Mage](https://chocobooyy.itch.io/sentence-mage)
+
+  The Sentence Mage is a pixel art puzzle game that teaches Japanese sentences. You put word stones in a row, and the world does exactly what your sentence says. It starts from zero, with a few kana, and builds up to short sentences. Free, in the browser and for Windows, macOS, Linux and Android.
+
+- Uses its own GDScript implementation of FSRS-6 with the 21 default parameters, checked against a reference test from [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs). No optimizer runs in the game.
+- 90% desired retention, a 365-day maximum interval and no fuzz.
+- No rating buttons. Only the first sentence you try in a scene counts: solving it is `Good`, or `Hard` if you needed help, and a sentence that breaks gives `Again` to the known word where it broke.
+- Due words decide which review scenes come next.
+
 #### [Unitorly](https://www.unitorly.com/en)
 
 A study planner for learning with AI apps. Claude or ChatGPT teaches through Unitorly's MCP connector; Unitorly keeps the learner's record per competency and schedules every review.
@@ -758,7 +816,6 @@ A study planner for learning with AI apps. Claude or ChatGPT teaches through Uni
 - Plans towards exam dates: material for an upcoming exam is pulled forward and reviewed before the date
 - Closed source; public documentation: https://github.com/unitorly/unitorly-mcp
 - Pricing: CHF 4.90 / EUR 4.90 / USD 5.90 per month, first month free
-
 
 #### [VektaDeck](https://vektadeck.com/)
 
@@ -775,6 +832,17 @@ VektaDeck is a free browser-based active recall tool for architecture diagrams (
 - Paid app, with a 7-day free trial on the annual plan. iPhone, iPad and Apple Watch.
 
 Available on [App Store](https://apps.apple.com/app/id6789744088).
+
+#### [Vocalibur](https://vocalibur.app/en/)
+
+Vocalibur is an iPhone app for learning English vocabulary, from the most common word to the rarest: 30,000 ready-made cards ranked by frequency, each word in a sentence, for speakers of French, German, Spanish and Italian.
+
+- Native Swift implementation of FSRS-6, tested against [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs); 90% desired retention.
+- Once a learner has enough reviews, the app fits FSRS-6 parameters to their own history on the device, and offers them when they predict better than the defaults.
+- A word missed during a session comes back after about a dozen other cards.
+- Free without an account or ads, optional Premium. iPhone, iOS 18 or later.
+
+Available on [App Store](https://apps.apple.com/app/id6811388702).
 
 #### [VocLock](https://littlelockstudio.app/)
 
