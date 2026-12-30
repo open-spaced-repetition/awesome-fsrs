@@ -594,6 +594,10 @@ Fluentish is a language-learning app for iPhone, iPad and Android, built to repl
 
 Available on [App Store](https://apps.apple.com/app/apple-store/id6795129722?pt=128972566&ct=awesome-fsrs&mt=8) and [Google Play](https://play.google.com/store/apps/details?id=co.fluentish.app&referrer=utm_source%3Dawesome-fsrs%26utm_medium%3Dlisting).
 
+#### [GateTrack](https://github.com/UtsavMurudi/GateTrack)
+
+  Free, open-source (MIT) local-first study planner for GATE exam preparation, available as a zero-install browser app ([gatetrack.pages.dev](https://gatetrack.pages.dev/)) and local desktop app. Includes an FSRS-6 spaced repetition queue with configurable desired retention (`85%–94%`), live next-interval previews, and an interactive forgetting curve, plus an adaptive timetable, PYQ tracker, Study Clock, and JSON backup/restore.
+
 #### [Get Chunks](https://www.getchunks.app/)
 
 Get Chunks is a free iPhone app for learning whole phrases (lexical chunks) instead of single words, in English, German, Spanish and French. You type a phrase and it fills in the translation and example sentences, or you start from a ready-made deck. Reviews mix flashcards with quizzes, gap-fills and sentence translation. No ads. Closed source.
