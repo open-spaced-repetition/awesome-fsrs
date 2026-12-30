@@ -353,6 +353,15 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - Desired retention is fixed at 90% with day-granularity intervals; no per-user parameter optimizer or interval fuzz yet.
 - Supports both 4-rating (Again, Hard, Good, Easy) and 2-rating review modes; existing review histories are migrated into FSRS memory states via history replay.
 
+#### [Zugle Learning](https://zugle.com.br/)
+
+  Zugle Learning is a web study app from Brazil, with the interface in Portuguese, English, Spanish, German and Japanese. Every card belongs to a note in your own library; notes can be written in the app or imported from Notion, a PDF or photos of pages. You write the cards yourself or approve ones that AI suggests from a note. Separately from the flashcards, AI can ask questions about your notes and grade your written answers. Closed source, account required. Reviewing flashcards is free and doesn't count toward any plan limit; AI features have daily limits, which paid monthly plans raise.
+
+- Uses its own TypeScript implementation of FSRS-5 with the 19 default parameters and 90% desired retention. No optimizer runs, so the weights aren't fitted to your review history.
+- After 30 reviews made at least a day after the previous one, a single personal factor (between 0.6 and 1.6), estimated from what you remembered, scales the intervals. Stability and difficulty still follow the default weights.
+- Four ratings (Again, Hard, Good and Easy), each with its next interval shown before you choose. Same-day reviews use FSRS-5 short-term stability, fuzz is on, and intervals are capped at 365 days.
+- There is no Anki import. Cards can be exported to a file that Anki imports, without review history.
+
 ### Note-taking
 
 #### [Conspecto](https://conspecto.org/)
