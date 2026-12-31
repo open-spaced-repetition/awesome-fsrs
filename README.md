@@ -228,6 +228,13 @@ Klappa is a free flashcard app for the web and macOS, built by a dental student 
 - `enable_fuzz: true` and `maximum_interval: 365`, so a batch of cards generated together stops arriving together, and nothing is scheduled beyond a year.
 - Questions missed in a written paper or an oral are turned back into cards automatically, deduplicated against the existing deck.
 
+#### [OpenStudy](https://github.com/dylanduong-work/OpenStudy)
+
+OpenStudy is a free, MIT-licensed app that turns lecture recordings and course materials into flashcards. Learners can replay the cited passage or check the source excerpt before adding a card to review. The app runs locally and exports checked cards as Anki decks.
+
+- Uses [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs) 6.3.5 with four ratings (Again, Hard, Good, Easy) and interval fuzzing disabled.
+- Stores due dates and scheduling state on the learner's computer.
+
 #### [Origa](https://github.com/yurvon-screamo/origa)
 
   Open source Japanese learning app for desktop (Windows, Linux, macOS) and Android. Built-in dictionaries, kanji, grammar, and phrases — all scheduled with FSRS. Russian and English. Offline-first.
