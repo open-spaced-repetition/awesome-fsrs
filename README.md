@@ -841,6 +841,12 @@ Available on [App Store](https://apps.apple.com/us/app/schwanki-scroll-anki-voca
 
 Available on [App Store](https://apps.apple.com/app/id6789021306).
 
+#### [Tembrica Vocabulary Trainer](https://tembrica.com/en/vocabulary-trainer)
+
+Web trainer for English vocabulary: your own words or the 10,000 most common ones, with the level, transcription and audio filled in. Cards can be exported to Anki (`.apkg`) and CSV. 20 new words a day without a plan, more with Premium; the page shows ads.
+
+- Its own JavaScript implementation of FSRS-5, compared with [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs). Closed source.
+
 #### [The Sentence Mage](https://chocobooyy.itch.io/sentence-mage)
 
   The Sentence Mage is a pixel art puzzle game that teaches Japanese sentences. You put word stones in a row, and the world does exactly what your sentence says. It starts from zero, with a few kana, and builds up to short sentences. Free, in the browser and for Windows, macOS, Linux and Android.
