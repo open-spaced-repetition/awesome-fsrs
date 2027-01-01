@@ -57,6 +57,15 @@ A curated list of awesome FSRS implementations, papers and resources. Feel free 
 
   AceCards is a native flashcard app for iPhone, iPad, Mac, and Apple Watch on the [App Store](https://apps.apple.com/app/apple-store/id6819366772?pt=128636440&ct=awesome_fsrs&mt=8). Built around FSRS 4.5 with offline storage and private iCloud sync (no account required), it imports standard Anki `.apkg` decks and Quizlet lists, includes native Image Occlusion and an on-device Photo OCR textbook scanner, and ships with a 365-day review heatmap. Core flashcards, `.apkg` import, and FSRS 4.5 reviews are free; optional PRO adds unlimited OCR, iCloud sync, and advanced stats.
 
+#### [Anchrs](https://anchrs.com/)
+
+  Anchrs is an AI-native flashcard marketplace and study app for the web, ChatGPT, Claude, and Apple devices (iPhone, iPad, and Mac on the [App Store](https://apps.apple.com/us/app/anchrs/id6747633811)). Learners and instructors can create, share, and review flashcards across ChatGPT, Claude, the website, and Apple devices with one account (18+), or import Anki `.apkg`/`.colpkg` decks. It connects to AI assistants through a remote [MCP server](https://anchrs.com/integrations/mcp). Creating and reviewing ordinary flashcards is free; Anki imports are free up to the account allowance, with optional Anchrs Premium for larger imports.
+
+- Uses its own Ruby implementation of FSRS-6 (21 default parameters) on the server for all shared-account reviews across web, ChatGPT, Claude, and signed-in Apple clients, validated against `py-fsrs` 6.3.4 reference vectors.
+- Default 90% desired retention, 36,500-day maximum interval, and deterministic interval fuzzing. No optimizer runs yet, so default FSRS-6 weights are used.
+- Four ratings (Again, Hard, Good, Easy). No learning steps: Again leaves a card due immediately, and same-day repeats use FSRS-6 short-term stability (where only Again can lower stability).
+- Imported Anki decks preserve FSRS memory state when present or replay the card's Anki review log to seed FSRS-6 state.
+
 #### [Anki](https://apps.ankiweb.net/)
 
   Free and open source, content-agnostic flashcard application for Windows, Mac, Linux, iPhone, and Android. Supports text, images, audio, videos, and scientific markup (via LaTex). Offers free synchronization service using AnkiWeb, with community-shared add-ons and decks.
