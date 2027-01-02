@@ -282,6 +282,14 @@ Pomki is a spaced repetition flashcard app for students, on iPhone, iPad and And
 - Recall uses its own TypeScript implementation of FSRS-4.5.
 - Default target retention is set to 90%.
 
+#### [Recolo](https://recolo.wiki/)
+
+  Recolo is a free, open-source (MIT) flashcard app written in the Blood programming language. It keeps the study library on your own device and imports and exports Anki `.apkg` decks. The download is for Apple Silicon Macs (macOS 15 or later); Linux builds from source. Source on [GitHub](https://github.com/veritaswiki/recolo).
+
+- Uses its own Blood port of the FSRS-7 scheduler from [fsrs-rs](https://github.com/open-spaced-repetition/fsrs-rs), tested against 240 reference vectors.
+- Default 34 parameters and 90% desired retention, with four ratings (Again, Hard, Good and Easy). Version 0.5.3 has no parameter optimizer or interval fuzz.
+- Review history in imported Anki decks is replayed through FSRS-7.
+
 #### [Rember](https://www.rember.com/)
 
   A simple yet powerful spaced repetition system designed to help you remember more. It uses AI to automatically generate cards and FSRS-5 to schedule your reviews.
